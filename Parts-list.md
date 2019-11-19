@@ -13,7 +13,6 @@
 	- jumper wires ($7)
 		- for connecting trellis and pi, but could have soldered
 		- https://www.amazon.com/gp/product/B01EV70C78
-- plywood for enclosure ($3)
 - screws ($6 if you bought only what you needed)
 	- M2 16mm flathead screws [x4]
 		- bought 10 on ebay for $4
@@ -24,5 +23,7 @@
 - midi-usb cable ($14)
 	- for clock sync [optional]
 	- https://www.amazon.com/gp/product/B07BFV7Z48
+- plywood (or acrylic) for enclosure ($3)
+	- stain and finish for wood [optional]
 
 Minimum cost: $70 (no midi cable)
