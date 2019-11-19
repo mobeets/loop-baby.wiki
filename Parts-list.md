@@ -1,6 +1,3 @@
---------------
-Parts
---------------
 
 - raspberry pi 3B ($35)
 - Syba USB audio in/out ($7)
@@ -14,7 +11,7 @@ Parts
 		- for connecting trellis and pi
 		- https://www.adafruit.com/product/3568
 	- jumper wires ($7)
-		- for connecting trellis and pi, but could have
+		- for connecting trellis and pi, but could have soldered
 		- https://www.amazon.com/gp/product/B01EV70C78
 - plywood for enclosure ($3)
 - screws ($6 if you bought only what you needed)
