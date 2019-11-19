@@ -2,7 +2,7 @@
 - raspberry pi 3B ($35)
 - Syba USB audio in/out ($7)
 	- https://www.amazon.com/gp/product/B001MSS6CS
-- silicon buttons ($5)
+- silicone buttons ($5)
 	- https://www.adafruit.com/product/1611
 - NeoTrellis RGB PCB driver ($13)
 	- https://www.adafruit.com/product/3954
